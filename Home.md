@@ -5,7 +5,7 @@ Working Process
 * Git.
 
   * Learning.
-  * Notes.
+  * [Notes](https://github.com/gsxab/hello-world/wiki/Some-Notes-on-GIT).
 
 * Thesis.
 
