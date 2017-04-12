@@ -1,4 +1,4 @@
-Working Process
+Weekly Process
 
 # Week 1 (2017.4.8-15)
 
@@ -9,8 +9,8 @@ Working Process
 
 * Thesis.
 
-  * Trying to understand.
+  * ... Trying to understand.
 
 * Book.
 
-  * Not read yet.
+  * Looked through it roughly.
