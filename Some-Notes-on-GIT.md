@@ -12,6 +12,8 @@ Before the notes, I recommand some tutorials and blogs to refer.
 
 ## Frequently Used Commands & Concepts
 
+### Basic
+
 * Repo(版本库)
 
 Repo, short for repository, can be abstracted to a directory, under which all changes will be monitered by git to be recalled or reset.
@@ -31,6 +33,8 @@ Everything changed in the repo will be filtered to display.
 Configure git.
 Some settings to configure git. Used when setting up.
 
+### Staging
+
 * Staging Area(暂存区)
 
 Area to group files.
@@ -43,6 +47,20 @@ Add file to the staging area.
 When a file is `untracked` or `unstaged`, you can use the command `git add <filename>` to make it `staged`.
 When you want to add all modifications in the directory, use command `git add -A` and then `git status` to check which one you are not willing to add.
 
+* `git checkout --`
+
+Unstage file.
+When a file is staged, you can run `git checkout -- <filename>` to reset it. Then the file will be set from `staged` to `unstaged`.
+
+* `git reset`
+
+* Deleted files
+
+Files deleted in the directory are marked `deleted`.  Deletion will be committed on committing.
+Additionally, `git add -A` will also include deleted files.
+
+### Committing & Resetting
+
 * `git commit`
 
 Store the staging area.
@@ -53,7 +71,19 @@ After committing, a new version is formed on your computer. And then we can push
 
 * `git log`
 
-Get a log for versions.
+Get a log for all versions.
+Version ifdentifier, author and time will be shown.
+
+* Version identifier & HEAD
+
+Every commission will be with symbol composing of 40 hex number, the last seven of which is used to refer to a commission.
+`HEAD` points to the last version, and `HEAD^` the last but one, `HEAD^^` the last but two, etc., and `HEAD~10` for ten.
+
+* `git reset --hard`
+
+Revert the version to the specific one.
+
+### Remote Operation
 
 * `git remote add`
 
@@ -65,6 +95,12 @@ Push a commit onto server.
 After committing, changes have been recorded on your disk, but not on the server or remote repo. So we need a command to push it onto the remote repo.
 `git push <remote> <branch>`
 If you use `-u` switch here, the `<remote> <branch>` arguments will be stored, and when you call `git push` without arguments, the stored arguments will be default options.
+
+* `git pull`
+
+Pull latest version.
+
+### Branch
 
 * Branch(分支)
 
@@ -80,3 +116,47 @@ Command `git branch <branch>` will create a new branch called `<branch>`.
 * `git checkout`
 
 Switch to a specific branch
+`git checkout <branch>`.
+`git checkout -b <branch>` will create the branch `<branch>` and then switch to it.
+Remember `git checkout -- <filename>`? If you omit the option `--`, and you have a branch called exactly `<filename>`, the command will switch to the branch instead.
+
+* `git merge`
+
+Merge a branch to current branch.
+`git merge <branch>`
+
+* Conflict
+
+When a version has conflict with another, it will be automatically merged if there are only insertions & deletions. But if two different mod...ns have been made, the auto merge will fail. And conflicted will be displayed like
+```
+<<<<<<< HEAD
+<content in HEAD>
+=======
+<content in branch>
+>>>>>>> <branch_name>
+```
+Then you should modify the file manually and add and commit.
+
+### Stashing
+
+* `git stash`
+
+Stash a branch.
+When you pull or create a new branch, you may want to hide all your mod...ns. Stash it.
+After calling `git stash`, your work will be hidden and the branch behave as you didn't done that.
+
+* `git stash list`
+
+List out stashes.
+
+* `git stash apply`/`git stash pop`
+
+Recover into a stash.
+The `apply` version will not delete the stash, but the latter will.
+You can also run `git stash drop` to delete a stash manually.
+
+### Other
+
+* `git diff`
+
+View the difference of specific file before and after a version.
