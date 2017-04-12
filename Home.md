@@ -13,4 +13,4 @@ Weekly Process
 
 * Book.
 
-  * Looked through it roughly.
+  * Looked through it roughly. Not confidence enough to write anything without referencing.
