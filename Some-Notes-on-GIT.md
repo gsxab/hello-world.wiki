@@ -1,5 +1,3 @@
-Not Finished
-
 # GIT
 
 ## Reference
