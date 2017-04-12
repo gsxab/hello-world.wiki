@@ -64,9 +64,19 @@ Create a remote repo.
 Push a commit onto server.
 After committing, changes have been recorded on your disk, but not on the server or remote repo. So we need a command to push it onto the remote repo.
 `git push <remote> <branch>`
-If you use `-u` switch here, the <remote><branch> arguments will be stored, and when you call `git push` without arguments, the stored arguments will be default options.
+If you use `-u` switch here, the `<remote> <branch>` arguments will be stored, and when you call `git push` without arguments, the stored arguments will be default options.
 
 * Branch(分支)
 
 A branch is a timeline. When we create a new version and don't want it to influence 'master' branch, we can make a branch.
-The default name of the original branch is 'master'.
+The default name of the original branch is 'master'. The 'master' branch should be a stable one, changes should only be on it when a version is done.
+
+* `git branch`
+
+Show working branch or create a branch.
+Command `git branch` with no arguments will display the current branch onto screen.
+Command `git branch <branch>` will create a new branch called `<branch>`.
+
+* `git checkout`
+
+Switch to a specific branch
