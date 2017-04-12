@@ -157,4 +157,4 @@ You can also run `git stash drop` to delete a stash manually.
 
 * `git diff`
 
-View the difference of specific file before and after a version.
+View the difference of specific file before and after a version, or the difference between two versions.
