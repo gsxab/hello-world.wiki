@@ -25,4 +25,4 @@ Weekly Process
 
 * NBA instance
 
-  * Reading. <del>Too long and boring for me to finish.</del>
+  * Reading.  <del>Too long and boring for me to finish.</del>
