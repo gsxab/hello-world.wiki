@@ -13,4 +13,16 @@ Weekly Process
 
 * Book.
 
+  * Implementing that.
+  
+# Week 2 (4.16-4.22)
+
+* Book.
+
   * Implemented except the section about entropy. There must be something wrong.
+
+  * Maybe I'll post a snapshot of the result figure.
+
+* NBA instance
+
+  * Reading. <del>Too long and boring for me to finish.</del>
