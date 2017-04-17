@@ -9,8 +9,8 @@ Weekly Process
 
 * Thesis.
 
-  * ... Trying to understand.
+  * ... Err.
 
 * Book.
 
-  * Looked through it roughly. Not confidence enough to write anything without referencing.
+  * Implemented except the section about entropy. There must be something wrong.
