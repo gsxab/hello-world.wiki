@@ -19,10 +19,10 @@ Weekly Process
 
 * Book.
 
-  * Implemented except the section about entropy. There must be something wrong.
+  * Implemented almost all but the section about entropy. There must be something wrong.(4.16)
 
-  * Maybe I'll post a snapshot of the result figure.
+  * The section still doesn't work. Maybe I'll post a snapshot of the result figure.(4.17)
 
 * NBA instance
 
-  * Reading.  <del>Too long and boring for me to finish.</del>
+  * Reading.  <del>Too long and boring for me to finish.</del> (4.17)
