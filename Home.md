@@ -23,6 +23,11 @@ Weekly Process
 
   * The section still doesn't work. Maybe I'll post a snapshot of the result figure.(4.17)
 
+  * Again I plot a new image and it really looks good :) . It'll be better if colored properly. But it is not such a L-shaped figure as I remember to be mentioned on the book. (4.22)
+
 * NBA instance
 
   * Reading.  <del>Too long and too boring for me to finish.</del> (4.17)
+
+  * Finished it and try to copy-paste. Something wrong happened.
+
