@@ -31,3 +31,8 @@ Weekly Process
 
   * Finished it and try to copy-paste. Something wrong happened.
 
+# Week 3 (4.23-4.29)
+
+* (No spare time during last weekend so nothing was done on 4.22-23).
+
+* Learning about ssh and algorithms.(4.24)
