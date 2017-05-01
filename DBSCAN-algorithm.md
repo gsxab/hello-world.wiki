@@ -13,7 +13,11 @@ The data are considered points scattered in space. In the process, points are di
 
 Two points are:
 - Directly reachable: Point ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) is directly reachable from point ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) means that ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) is within distance ![img](http://chart.googleapis.com/chart?cht=tx&chl=%5Cvarepsilon) from ![img](http://chart.googleapis.com/chart?cht=tx&chl=B).
-- Density-reachable (reachable): Point ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) is (density-)reachable from point ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) means there exists a path ![img](http://chart.googleapis.com/chart?cht=tx&chl=BC_1C_2C_3...C_nA), where <strong> ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) and all of ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_i (i=1,2,...,n)) must be core points</strong> and ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_1) from ![img](http://chart.googleapis.com/chart?cht=tx&chl=B), ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) from ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_n), ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_i) from ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_{i+1}), ![img](http://chart.googleapis.com/chart?cht=tx&chl=(i=1,2,...,n-1)) are all directly reachable. Note that the origin ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) must be a core point while ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) may not, so it is not symmetric.
+- Density-reachable (reachable): Point ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) is (density-)reachable from point ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) means there exists a path ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_0C_1C_2C_3...C_n), where 
+1. ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_0=B,C_n=A);
+2. <strong>all of ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_i (i=0,1,2,...,n-1)) must be core points</strong>;
+3. ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_i) from ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_{i+1}), ![img](http://chart.googleapis.com/chart?cht=tx&chl=(i=0,1,2,...,n-1)) are all directly reachable.
+<br/>Note that the origin ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) must be a core point while ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) may not, so it is not symmetric.
 - Density-connected: Point ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) and ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) are density-connected when there exists a point ![img](http://chart.googleapis.com/chart?cht=tx&chl=O) such that ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) and ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) are both density-reachable from ![img](http://chart.googleapis.com/chart?cht=tx&chl=O).
 
 A point is:
@@ -83,6 +87,12 @@ Wikipedia says,
 "Note that the algorithm can be simplified by merging the per-point 'has been visited' and 'belongs to cluster C' logic, as well as by inlining the contents of the 'expandCluster' subroutine, which is only called from one place."
 "Additionally, the regionQuery function need not return P in the list of points to be visited, as long as it is otherwise still counted in the local density estimate."
 
-## Estimation for eps and minpts
+## Estimation for ![img](http://chart.googleapis.com/chart?cht=tx&chl=%5Cvarepsilon) and ![img](http://chart.googleapis.com/chart?cht=tx&chl=minPts)
+
+(Wikipedia)
+>- minPts: A minimum minPts can be derived from the number of dimensions D in the data set, as ![img](http://chart.googleapis.com/chart?cht=tx&chl=minPts%5Cgeq%20D%2B1). Larger values are usually better for data sets with noise and will yield more significant clusters. The larger the data set, the larger the value of minPts should be chosen.
+- eps: The value can then be chosen by using a k-distance graph, plotting the distance to the k = minPts nearest neighbor. Good values of eps are where this plot shows a strong bend: if eps is chosen much too small, a large part of the data will not be clustered; whereas for a too high value of ε, clusters will merge and the majority of objects will be in the same cluster. In general, small values of ε are preferable, and as a rule of thumb only a small fraction of points should be within this distance of each other.
+
+The blog explained the way to find better eps that get a k-distance (the distance of the k-th nearest neighbor) collection, sort it and then plot it and it will be a good eps where it go sheerly.
 
 (To be continued...)
