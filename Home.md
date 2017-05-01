@@ -36,3 +36,7 @@ Weekly Process
 * (No spare time during last weekend so nothing was done on 4.22-23).
 
 * Learning about ssh and algorithms.(4.24)
+
+# Week 4 (4.30-5.6)
+
+* Learning DBScan. (4.30-5.1)
