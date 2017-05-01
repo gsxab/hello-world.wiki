@@ -1,4 +1,3 @@
-<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
 # Reference
 
 [Wikipedia page for DBSCAN](https://en.wikipedia.org/wiki/DBSCAN) <br/>
@@ -8,17 +7,17 @@
 
 DBSCAN is short for <b>d</b>ensity-<b>b</b>ased <b>s</b>patial <b>c</b>lustering of <b>a</b>pplications with <b>n</b>oise.
 
-The algorithm depends on two parameters, \\( \epsilon \\) and \\( minPts \\) (for minimal points)
+The algorithm depends on two parameters, ![img](http://chart.googleapis.com/chart?cht=tx&chl=%5Cvarepsilon) and ![img](http://chart.googleapis.com/chart?cht=tx&chl=minPts) (for minimal points)
 
 The data are considered points scattered in space. In the process, points are divided into three categories: core points, density-reachable points, outliers.
 
 Two points are:
-- Directly reachable: Point $ A $ is directly reachable from point $ B $ means that $ A $ is within distance $ \epsilon $ from $ B $.
-- Density-reachable (reachable): Point $ A $ is (density-)reachable from point $ B $ means there exists a path $ BC_1C_2C_3...C_nA $, where <strong> $ B $ and all of $ C_i (i=1,2,...,n) $ must be core points</strong> and $ C_1 $ from $ B $, $ A $ from $ C_n $, $ C_i $ from $ C_{i+1} $ $ (i=1,2,...,n-1) $ are all directly reachable. Note that the origin $ B $ must be a core point while $ A $ may not, so it is not symmetric.
-- Density-connected: Point $ A $ and $B$ are density-connected when there exists a point $ O $ such that $ A $ and $ B $ are both density-reachable from $ O $.
+- Directly reachable: Point ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) is directly reachable from point ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) means that ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) is within distance ![img](http://chart.googleapis.com/chart?cht=tx&chl=%5Cvarepsilon) from ![img](http://chart.googleapis.com/chart?cht=tx&chl=B).
+- Density-reachable (reachable): Point ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) is (density-)reachable from point ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) means there exists a path ![img](http://chart.googleapis.com/chart?cht=tx&chl=BC_1C_2C_3...C_nA), where <strong> ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) and all of ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_i (i=1,2,...,n)) must be core points</strong> and ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_1) from ![img](http://chart.googleapis.com/chart?cht=tx&chl=B), ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) from ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_n), ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_i) from ![img](http://chart.googleapis.com/chart?cht=tx&chl=C_{i+1}), ![img](http://chart.googleapis.com/chart?cht=tx&chl=(i=1,2,...,n-1)) are all directly reachable. Note that the origin ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) must be a core point while ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) may not, so it is not symmetric.
+- Density-connected: Point ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) and ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) are density-connected when there exists a point ![img](http://chart.googleapis.com/chart?cht=tx&chl=O) such that ![img](http://chart.googleapis.com/chart?cht=tx&chl=A) and ![img](http://chart.googleapis.com/chart?cht=tx&chl=B) are both density-reachable from ![img](http://chart.googleapis.com/chart?cht=tx&chl=O).
 
 A point is:
-- A core point, if at least $minPts$ points are directly reachable from it (including itself). 
+- A core point, if at least ![img](http://chart.googleapis.com/chart?cht=tx&chl=minPts) points are directly reachable from it (including itself). 
 - A density-reachable point, alias reachable point, when density-reachable from a core point. 
 - An outlier, if not reachable from any.
 
@@ -29,7 +28,7 @@ So a cluster includes at least one core points and all points connected with the
 
 # Algorithm
 
-## For known $ \epsilon $ and $ minPts $
+## For known ![img](http://chart.googleapis.com/chart?cht=tx&chl=%5Cvarepsilon) and ![img](http://chart.googleapis.com/chart?cht=tx&chl=minPts)
 
 ``` pseudo
 //global grouping mark, NOISE for noise, zero for not in any clusters yet, positive cluster id for cluster
