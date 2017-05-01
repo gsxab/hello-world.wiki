@@ -7,14 +7,14 @@
 
 DBSCAN is short for <b>d</b>ensity-<b>b</b>ased <b>s</b>patial <b>c</b>lustering of <b>a</b>pplications with <b>n</b>oise.
 
-The algorithm depends on two parameters, $\epsilon and $minPts$ (for minimal points)
+The algorithm depends on two parameters, $ \epsilon $ and $ minPts $ (for minimal points)
 
 The data are considered points scattered in space. In the process, points are divided into three categories: core points, density-reachable points, outliers.
 
 Two points are:
-- Directly reachable: Point $A$ is directly reachable from point $B$ means that $A$ is within distance $\epsilon$ from $B$.
-- Density-reachable (reachable): Point $A$ is (density-)reachable from point $B$ means there exists a path $BC_1C_2C_3...C_nA$, where <strong>$B$ and all of $C_i(i=1,2,...,n)$ must be core points</strong> and $C_1$ from $B$, $A$ from $C_n$, $C_i$ from $C_{i+1}$ $(i=1,2,...,n-1)$ are all directly reachable. Note that the origin $B$ must be a core point while $A$ may not, so it is not symmetric.
-- Density-connected: Point $A$ and $B$ are density-connected when there exists a point $O$ such that $A$ and $B$ are both density-reachable from $O$.
+- Directly reachable: Point $ A $ is directly reachable from point $ B $ means that $ A $ is within distance $ \epsilon $ from $ B $.
+- Density-reachable (reachable): Point $ A $ is (density-)reachable from point $ B $ means there exists a path $ BC_1C_2C_3...C_nA $, where <strong> $ B $ and all of $ C_i (i=1,2,...,n) $ must be core points</strong> and $ C_1 $ from $ B $, $ A $ from $ C_n $, $ C_i $ from $ C_{i+1} $ $ (i=1,2,...,n-1) $ are all directly reachable. Note that the origin $ B $ must be a core point while $ A $ may not, so it is not symmetric.
+- Density-connected: Point $ A $ and $B$ are density-connected when there exists a point $ O $ such that $ A $ and $ B $ are both density-reachable from $ O $.
 
 A point is:
 - A core point, if at least $minPts$ points are directly reachable from it (including itself). 
@@ -28,7 +28,7 @@ So a cluster includes at least one core points and all points connected with the
 
 # Algorithm
 
-## For known $\epsilon$ and $minPts$
+## For known $ \epsilon $ and $ minPts $
 
 ``` pseudo
 //global grouping mark, NOISE for noise, zero for not in any clusters yet, positive cluster id for cluster
