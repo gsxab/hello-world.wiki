@@ -1,13 +1,14 @@
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
 # Reference
 
-[Wikipedia page for DBSCAN](https://en.wikipedia.org/wiki/DBSCAN)
+[Wikipedia page for DBSCAN](https://en.wikipedia.org/wiki/DBSCAN) <br/>
 [Blog by Shi Yanjun](http://shiyanjun.cn/archives/1288.html?utm_source=tuicool&utm_medium=referral)
 
 # Abstract Description
 
 DBSCAN is short for <b>d</b>ensity-<b>b</b>ased <b>s</b>patial <b>c</b>lustering of <b>a</b>pplications with <b>n</b>oise.
 
-The algorithm depends on two parameters, $ \epsilon $ and $ minPts $ (for minimal points)
+The algorithm depends on two parameters, \\( \epsilon \\) and \\( minPts \\) (for minimal points)
 
 The data are considered points scattered in space. In the process, points are divided into three categories: core points, density-reachable points, outliers.
 
